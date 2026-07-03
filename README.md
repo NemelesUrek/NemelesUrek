@@ -48,16 +48,17 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 ![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Finventario--api-blue?logo=github)
 ![Live](https://img.shields.io/badge/Live-Render-informational)
 
-**Backend de gestión de inventario desplegado en producción:**
+**Sistema de inventario completo desplegado en producción** *(demo con login: `admin` / `admin123`)*:
 - 🔌 API REST completamente documentada (Swagger UI)
-- 📦 CRUD de productos, categorías, stock y movimientos
+- 📦 CRUD de productos (con **foto y código de barras**), proveedores, stock y movimientos con **comprobante PDF**
+- 🔐 Login de sesión con **roles (RBAC)** y anti fuerza bruta; **cada rol ve solo sus vistas** (almacén trabaja sin ver precios) — endurecido con pruebas de seguridad propias, en vivo en la demo
+- 📷 **Escáner de códigos** con lector USB o con la **cámara del teléfono** (HTTPS local + QR, offline)
+- 🖥️ **App de escritorio para Windows**: instalador propio (Inno Setup), ventana nativa, bandeja del sistema y splash — mismo backend, JRE embebido
 - 🗄️ Base de datos SQL con JPA/Hibernate (H2 en la demo; portable a PostgreSQL/MySQL)
-- ✅ Tests de integración (MockMvc) corriendo en CI
-- 🚀 CI/CD con GitHub Actions + despliegue en Render
-- 🔐 Login con roles (RBAC), protección anti fuerza bruta y proveedores/adjuntos — rama `security/hardening`, endurecida con pruebas de ataque (CI verde)
+- ✅ Tests de integración (MockMvc) en **CI/CD con GitHub Actions** + despliegue en Render
 - 🧾 Facturación electrónica CFDI 4.0 (México) — rama `feature/efactura`, en desarrollo
 
-**Tech:** Java 17, Spring Boot 3.x, JPA/Hibernate, SQL, Maven, Docker, GitHub Actions
+**Tech:** Java 17, Spring Boot 3.x (Web, Security, JPA), SQL, Maven, Docker, GitHub Actions, jpackage + Inno Setup
 
 🔗 **Repo:** https://github.com/NemelesUrek/inventario-api  
 🔗 **API en vivo:** https://inventario-api-h6b3.onrender.com/swagger-ui/index.html *(plan gratuito: el primer arranque tarda ~30-50 s)*
@@ -86,9 +87,10 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 
 ## 📈 Últimas actualizaciones
 
+- **Jul 2026:** App de escritorio de Windows con instalador propio (Inno Setup + bandeja + splash) y **vistas por rol** en la interfaz — todo en vivo en la demo
+- **Jul 2026:** Login con roles y endurecimiento de seguridad fusionados a `main` (la demo ahora pide sesión)
 - **Jun 2026:** Landing de invitación de boda en vivo + panel de inventario multicanal
 - **Jun 2026:** API de inventario en producción con seguridad verificada
-- **Jun 2026:** Perfil LinkedIn actualizado con proyectos destacados
 
 ---
 
@@ -104,4 +106,4 @@ Disponible para:
 
 ---
 
-**Licencia:** MIT | **Últimas actualizaciones:** junio 2026
+**Licencia:** MIT | **Últimas actualizaciones:** julio 2026
