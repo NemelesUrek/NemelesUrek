@@ -1,14 +1,34 @@
 # Nemeles 🚀
 
-**Developer Backend Java + Spring Boot | REST APIs | Frontend Web | Inventory Systems**
+**Developer Backend Java + Spring Boot | REST APIs | Frontend Web | Inventory Systems | Impresión 3D y corte láser**
 
-Desarrollador independiente enfocado en **soluciones escalables** con Java, Spring Boot y frontend moderno. Especializado en APIs REST, bases de datos SQL, y aplicaciones de escritorio multiplataforma.
+Desarrollador independiente enfocado en **soluciones escalables** con Java, Spring Boot y frontend moderno. Especializado en APIs REST, bases de datos SQL y aplicaciones de escritorio multiplataforma. También trabajo en el taller familiar de productos personalizados en impresión 3D y corte láser, y construyo herramientas web para ese oficio.
 
 ---
 
 ## 📌 Proyectos destacados
 
-### 1. **NemelesInv** — Panel de inventario multicanal
+### 1. **Generador de nombres para corte láser** — herramienta gratuita para talleres
+![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Fgenerador--nombres--laser-blue?logo=github)
+![Live](https://img.shields.io/badge/Live-GitHub%20Pages-brightgreen)
+
+**Genera nombres en SVG listos para cortar en MDF, acrílico y madera, directo en el navegador:**
+- ✍️ Fuentes cursivas reales (Great Vibes, Pacifico, Dancing Script, Satisfy) con vista previa en vivo
+- 📏 Tamaño real en milímetros con presets de esfera, letrero y nombre grande
+- 💲 Precio estimado por cantidad de piezas
+- 📲 Pedido por WhatsApp con el mensaje ya redactado
+- 📤 Botones para compartir la herramienta con otros talleres
+
+**Tech:** HTML5, CSS3, JavaScript (Vanilla, un solo archivo), Google Fonts, SVG
+
+🔗 **Demo en vivo:** https://nemelesurek.github.io/generador-nombres-laser/
+🔗 **Repo:** https://github.com/NemelesUrek/generador-nombres-laser
+
+Si te sirve en tu taller, apóyame con una ⭐ en el repo y sigue nuestra página de Facebook [3Dx77](https://www.facebook.com/3Dx77print), donde subimos productos personalizados en impresión 3D y corte láser.
+
+---
+
+### 2. **NemelesInv** — Panel de inventario multicanal
 ![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Fnemelesinv--demo-blue?logo=github)
 ![Live](https://img.shields.io/badge/Live-GitHub%20Pages-brightgreen)
 
@@ -26,7 +46,7 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 
 ---
 
-### 2. **Invitación de boda** — Landing interactivo
+### 3. **Invitación de boda** — Landing interactivo
 ![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Finvitacion--boda--demo-blue?logo=github)
 ![Live](https://img.shields.io/badge/Live-GitHub%20Pages-brightgreen)
 
@@ -44,7 +64,7 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 
 ---
 
-### 3. **Sistema de Inventario API** — Backend Spring Boot
+### 4. **Sistema de Inventario API** — Backend Spring Boot
 ![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Finventario--api-blue?logo=github)
 ![Live](https://img.shields.io/badge/Live-Render-informational)
 
@@ -60,7 +80,7 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 
 **Tech:** Java 17, Spring Boot 3.x (Web, Security, JPA), SQL, Maven, Docker, GitHub Actions, jpackage + Inno Setup
 
-🔗 **Repo:** https://github.com/NemelesUrek/inventario-api  
+🔗 **Repo:** https://github.com/NemelesUrek/inventario-api
 🔗 **API en vivo:** https://inventario-api-h6b3.onrender.com/swagger-ui/index.html *(plan gratuito: el primer arranque tarda ~30-50 s)*
 
 ---
@@ -73,6 +93,8 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 | Bootstrap 5 | Spring Security, JPA | SQLite | Render, Linux | VS Code, IntelliJ IDEA |
 | Responsive Design | REST APIs, RBAC | Migrations | CI/CD | Postman, Swagger |
 
+**Taller:** impresión 3D (PLA, ABS, resina), corte y grabado láser (MDF, madera, acrílico), diseño de archivos SVG para corte.
+
 ---
 
 ## 💼 Sobre mí
@@ -80,13 +102,15 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 - 🎓 Experiencia: Backend Java/Spring Boot, APIs REST, Bases de datos SQL
 - 🌐 Multilingüe: JavaScript, HTML/CSS, SQL, Bash
 - 🚀 Mentalidad: Código limpio, testing, documentación, seguridad first
-- 📍 Ubicación: México
+- 📍 Ubicación: Jilotepec, México
 - ✉️ Contacto: [LinkedIn](https://www.linkedin.com/in/emuiser-ponce-mayorga-252991137/)
+- 📘 Facebook: [3Dx77](https://www.facebook.com/3Dx77print) — productos personalizados en 3D y láser
 
 ---
 
 ## 📈 Últimas actualizaciones
 
+- **Dic 2026:** Generador de nombres para corte láser publicado, herramienta gratuita para talleres con demo en vivo
 - **Jul 2026:** App de escritorio de Windows con instalador propio (Inno Setup + bandeja + splash) y **vistas por rol** en la interfaz — todo en vivo en la demo
 - **Jul 2026:** Login con roles y endurecimiento de seguridad fusionados a `main` (la demo ahora pide sesión)
 - **Jun 2026:** Landing de invitación de boda en vivo + panel de inventario multicanal
@@ -94,16 +118,17 @@ Desarrollador independiente enfocado en **soluciones escalables** con Java, Spri
 
 ---
 
-**¿Necesitas una solución personalizada?**  
+**¿Necesitas una solución personalizada?**
 Disponible para:
 - ✅ Desarrollo de APIs REST en Spring Boot
 - ✅ Dashboards web interactivos
 - ✅ Sistemas de inventario / gestión
 - ✅ Landing pages responsivas
 - ✅ Auditoría de seguridad en aplicaciones
+- ✅ Herramientas web para talleres de impresión 3D y corte láser
 
 💌 **Contacto:** emuiser1@gmail.com
 
 ---
 
-**Licencia:** MIT | **Últimas actualizaciones:** julio 2026
+**Licencia:** MIT | **Últimas actualizaciones:** diciembre 2026
