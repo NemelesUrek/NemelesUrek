@@ -68,7 +68,7 @@ Si te sirve en tu taller, apóyame con una ⭐ en el repo y sigue nuestra págin
 ![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Finventario--api-blue?logo=github)
 ![Live](https://img.shields.io/badge/Live-Render-informational)
 
-**Sistema de inventario completo desplegado en producción** *(demo con login: `admin` / `admin123`)*:
+**Sistema de inventario completo desplegado en producción**:
 - 🔌 API REST completamente documentada (Swagger UI)
 - 📦 CRUD de productos (con **foto y código de barras**), proveedores, stock y movimientos con **comprobante PDF**
 - 🔐 Login de sesión con **roles (RBAC)** y anti fuerza bruta; **cada rol ve solo sus vistas** (almacén trabaja sin ver precios) — endurecido con pruebas de seguridad propias, en vivo en la demo
