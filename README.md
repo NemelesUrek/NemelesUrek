@@ -1,161 +1,166 @@
-# Nemeles 🚀
-
-**Developer Backend Java + Spring Boot | REST APIs | Distributed & Game Systems | Frontend Web | Impresión 3D y corte láser**
-
-Desarrollador independiente enfocado en **arquitectura escalable y entrega rápida** con Java, Spring Boot, sistemas modulares y frontend moderno. También trabajo en el taller familiar de productos personalizados en impresión 3D y corte láser, y construyo herramientas web para ese oficio.
-
----
-
-## 📌 Proyectos destacados
-
-### 1. **Bahía Negra RP (NemelesRP)** — Plataforma GTA-RP crossplay sin mods *(Pre-Beta Privada)*
-![GitHub](https://img.shields.io/badge/Showcase-NemelesUrek%2Fnemeles--rp--showcase-D6126E?logo=github)
-![Stack](https://img.shields.io/badge/Java%2021-PaperMC%201.21.11-5E288C)
-![Crossplay](https://img.shields.io/badge/Crossplay-Java%20%2B%20Bedrock%20%2F%20Switch-00D4FF)
-![Status](https://img.shields.io/badge/Closed--Source-Architecture%20Showcase-222230)
-
 <p align="center">
-  <a href="https://github.com/NemelesUrek/nemeles-rp-showcase">
-    <img src="https://raw.githubusercontent.com/NemelesUrek/nemeles-rp-showcase/main/assets/showcase/banner.png" alt="Bahía Negra RP — NemelesRP Banner" width="100%" />
+  <a href="https://nemelesurek.github.io/nemeles-rp-showcase/">
+    <img src="assets/profile-banner.png" alt="Nemeles — Java Backend & Custom Minecraft Crossplay Engineer" width="100%" />
   </a>
 </p>
 
-**Motor de rol estilo GTA en Minecraft con paridad real PC Java, Bedrock, móvil y consolas — 0 MB de mods de cliente:**
-- 🧩 **39 módulos Maven · 697 archivos Java · ~79k LOC · 66 plugins integrados** bajo arquitectura *ports-and-adapters*
-- 📸 **Cámara Real 3D sin mods:** motor raytracer de vóxeles propio en Java que renderiza día/atardecer/noche, interiores, agua translúcida y selfies 3D directo a mapas vanilla (`FILLED_MAP`)
-- 📱 **Smartphone crossplay propietario:** mensajería, noticias, despacho de servicios, GPS con faro vertical (0 entidades) y UI adaptada a ratón, táctil y mando
-- 🧊 **42 props 3D animados** sincronizados Java + Bedrock dentro del presupuesto estricto de Nintendo Switch (**7.75 MiB ZIP / 19.25 MiB RAW**)
-- 🔒 **Economía dual atómica, justicia, vehículos, carreras y ciudad viva con FSM** *(repo 100% sin código fuente: solo arquitectura, 6 ADRs, roadmap de QA y renders con marca de agua)*
+<p align="center">
+  <a href="https://nemelesurek.github.io/nemeles-rp-showcase/"><img src="https://img.shields.io/badge/Live_Showcase-Portfolio_Site-00D4FF?style=for-the-badge&logo=githubpages&logoColor=0B0E17" alt="Live Showcase" /></a>
+  <a href="https://github.com/NemelesUrek/nemeles-rp-showcase/blob/main/docs/SERVICES.md"><img src="https://img.shields.io/badge/Services-Hire_%2F_Commissions-10B981?style=for-the-badge&logo=checkmarx&logoColor=0B0E17" alt="Services" /></a>
+  <a href="https://www.linkedin.com/in/emuiser-ponce-mayorga-252991137/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:emuiser1@gmail.com"><img src="https://img.shields.io/badge/Email-emuiser1%40gmail.com-D6126E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-**Tech:** Java 21 / 17, PaperMC 1.21.11, Maven, SQLite/HikariCP, Geyser/Floodgate, Raytracing 3D, JUnit 5, GitHub Actions
+<p align="center">
+  <strong>Independent Software Engineer</strong> focused on <strong>scalable Java architectures</strong>, <strong>hardened Spring Boot REST APIs</strong>, <strong>zero-mod Java + Bedrock/Switch game platforms</strong>, and <strong>zero-dependency web &amp; laser/3D maker tools</strong>.<br/>
+  <sub>📍 Jilotepec, México · Remote-first · English &amp; Español</sub>
+</p>
 
-🔗 **Showcase técnico y galería:** https://github.com/NemelesUrek/nemeles-rp-showcase
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## 🌟 Flagship Project — Bahía Negra RP *(NemelesRP)*
+
+<p align="center">
+  <a href="https://github.com/NemelesUrek/nemeles-rp-showcase">
+    <img src="https://raw.githubusercontent.com/NemelesUrek/nemeles-rp-showcase/main/assets/showcase/banner.png" alt="Bahía Negra RP — NemelesRP Showcase" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NemelesUrek/nemeles-rp-showcase"><img src="https://img.shields.io/badge/Architecture-Showcase_Repo-D6126E?style=flat-square&logo=github" alt="Repo" /></a>
+  <a href="https://nemelesurek.github.io/nemeles-rp-showcase/"><img src="https://img.shields.io/badge/Interactive-Live_Gallery-00D4FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Gallery" /></a>
+  <img src="https://img.shields.io/badge/Java_21-PaperMC_1.21.11-5E288C?style=flat-square" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Crossplay-Java_%2B_Bedrock_%2F_Switch-00D4FF?style=flat-square" alt="Crossplay" />
+  <img src="https://img.shields.io/badge/Client_Mods-0_MB_Required-10B981?style=flat-square" alt="Zero Mods" />
+  <img src="https://img.shields.io/badge/Source-Closed_%2F_Showcase_Only-1E293B?style=flat-square" alt="Closed Source" />
+</p>
+
+| Scale & Modularity | 3D Engine (Zero Mods) | Crossplay & Console Budget | Verification |
+| :--- | :--- | :--- | :--- |
+| **39 Maven modules** · **66 plugins** · **~79k Java LOC** under *ports-and-adapters* | Custom **Java voxel raytracer camera** (`FILLED_MAP` Bayer 4×4, day/sunset/night, 3D selfies) | **42 animated 3D props** + unified Dialog/Cumulus UI inside **7.75 MiB Switch cap** | **360+ JUnit 5 tests**, atomic SQLite WAL economy, 0-collision command gates |
+
+> 🔒 **Zero production source code published** — explore the [6 Architecture Decision Records](https://github.com/NemelesUrek/nemeles-rp-showcase/blob/main/docs/ARCHITECTURE.md), [QA Roadmap](https://github.com/NemelesUrek/nemeles-rp-showcase/blob/main/docs/ROADMAP_AND_QA.md), and [Watermarked Renders](https://nemelesurek.github.io/nemeles-rp-showcase/#gallery).
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## 🚀 Featured Open-Source & Live Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NemelesUrek/inventario-api">
+        <img src="assets/card_inventario.png" alt="NemelesInv — Inventory Control API" width="100%" />
+      </a>
+      <p>
+        <strong>Production-hardened Java 17 + Spring Boot 3.5</strong> inventory API, web app &amp; native Windows installer (<code>jpackage</code> + Inno Setup): RBAC + BCrypt, append-only audit trail, phone/USB barcode scanner, PDF receipts &amp; CI/CD.
+      </p>
+      <p>
+        <a href="https://inventario-api-h6b3.onrender.com"><img src="https://img.shields.io/badge/Live_App-Render-10B981?style=flat-square&logo=render&logoColor=white" alt="Live" /></a>
+        <a href="https://inventario-api-h6b3.onrender.com/swagger-ui/index.html"><img src="https://img.shields.io/badge/API-Swagger_UI-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" /></a>
+        <a href="https://github.com/NemelesUrek/inventario-api"><img src="https://img.shields.io/github/stars/NemelesUrek/inventario-api?style=flat-square&color=F59E0B" alt="Stars" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NemelesUrek/generador-nombres-laser">
+        <img src="assets/card_laser.png" alt="Laser Name & Vector Studio" width="100%" />
+      </a>
+      <p>
+        <strong>Free open-source CAM tool for laser workshops</strong> — 100% client-side in a single HTML file: script names to SVG curves, native <strong>LightBurn (<code>.lbrn2</code>)</strong>, DXF, boolean welding, sheet nesting, image vectorizer &amp; kerf gauge.
+      </p>
+      <p>
+        <a href="https://nemelesurek.github.io/generador-nombres-laser/"><img src="https://img.shields.io/badge/Try_Online-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=black" alt="Try Online" /></a>
+        <a href="https://github.com/NemelesUrek/generador-nombres-laser"><img src="https://img.shields.io/badge/License-MIT-3B82F6?style=flat-square" alt="MIT" /></a>
+        <a href="https://github.com/NemelesUrek/generador-nombres-laser"><img src="https://img.shields.io/github/stars/NemelesUrek/generador-nombres-laser?style=flat-square&color=F59E0B" alt="Stars" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NemelesUrek/nemelesinv-demo">
+        <img src="assets/card_nemelesinv.png" alt="NemelesInv Interactive SPA Demo" width="100%" />
+      </a>
+      <p>
+        <strong>Interactive inventory &amp; sales dashboard SPA</strong> with zero build step: role-based views, 5 live currencies (MXN/USD/EUR/COP/GBP), billing with PDF receipts, LocalStorage persistence &amp; light/dark mode.
+      </p>
+      <p>
+        <a href="https://nemelesurek.github.io/nemelesinv-demo/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-00D4FF?style=flat-square&logo=githubpages&logoColor=black" alt="Live Demo" /></a>
+        <a href="https://github.com/NemelesUrek/nemelesinv-demo"><img src="https://img.shields.io/github/stars/NemelesUrek/nemelesinv-demo?style=flat-square&color=F59E0B" alt="Stars" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NemelesUrek/invitacion-boda-demo">
+        <img src="assets/card_boda.png" alt="Digital Wedding Invitation SPA" width="100%" />
+      </a>
+      <p>
+        <strong>Single-file responsive digital event landing</strong> with 4 live color palettes (Sage · Blush · Navy · Mocha), persistent dark mode, countdown timer, and interactive RSVP flow — pure CSS/SVG visuals.
+      </p>
+      <p>
+        <a href="https://nemelesurek.github.io/invitacion-boda-demo/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-D6126E?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/NemelesUrek/invitacion-boda-demo"><img src="https://img.shields.io/github/stars/NemelesUrek/invitacion-boda-demo?style=flat-square&color=F59E0B" alt="Stars" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## 🤝 Work With Me / Contratación y Servicios
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h4>🎮 Minecraft &amp; Crossplay</h4>
+      <sub>Custom PaperMC/Java plugins, atomic anti-dupe economies, Java + Bedrock/Switch parity, unified Dialog/Cumulus UI, 3D props &amp; security audits.</sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>⚙️ Java Backend &amp; APIs</h4>
+      <sub>Spring Boot 3.x REST APIs, RBAC security hardening, SQL/SQLite migrations, Docker, CI/CD, Windows installers &amp; external integrations.</sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>🌐 Web &amp; Maker Tools</h4>
+      <sub>Fast single-file SPAs, interactive dashboards, responsive landings, and browser-based SVG/DXF/CAM utilities for 3D printing &amp; laser workshops.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  📋 <a href="https://github.com/NemelesUrek/nemeles-rp-showcase/blob/main/docs/SERVICES.md"><strong>Full Service Catalog (EN / ES)</strong></a> &nbsp;·&nbsp;
+  ✉️ <a href="mailto:emuiser1@gmail.com"><strong>emuiser1@gmail.com</strong></a> &nbsp;·&nbsp;
+  💼 <a href="https://www.linkedin.com/in/emuiser-ponce-mayorga-252991137/"><strong>LinkedIn</strong></a>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## 🛠️ Core Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java_17_%2F_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PaperMC-111827?style=for-the-badge&logo=minecraft&logoColor=00D4FF" alt="PaperMC" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/SQLite_%2F_PostgreSQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+  <br/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Swagger_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+</p>
+
+<details>
+<summary><strong>📈 Recent Engineering Milestones (2026)</strong></summary>
+
+- **Dec 2026:** **Bahía Negra RP** reached **39 Maven modules / 66 plugins / ~79k Java LOC**, custom 3D voxel raytracer camera, 42 animated crossplay props (7.75 MiB Switch budget), and live zero-source showcase site.
+- **Dec 2026:** **Laser Name & Vector Studio** shipped native LightBurn `.lbrn2` export, boolean letter welding, batch sheet nesting, SVG Doctor, and Bradley-Roth / Zhang-Suen vectorizer — 100% browser-local & MIT.
+- **Jul 2026:** **NemelesInv API** merged RBAC security hardening to `main` and shipped a native Windows desktop installer (`jpackage` + Inno Setup 6 + system tray).
+- **Jun 2026:** Launched production REST API on Render (CI/CD + Swagger) alongside zero-build interactive web demos.
+
+</details>
 
 ---
 
-### 2. **Generador de nombres para corte láser** — herramienta gratuita para talleres
-![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Fgenerador--nombres--laser-blue?logo=github)
-![Live](https://img.shields.io/badge/Live-GitHub%20Pages-brightgreen)
-
-**Genera nombres en SVG listos para cortar en MDF, acrílico y madera, directo en el navegador:**
-- ✍️ Fuentes cursivas reales (Great Vibes, Pacifico, Dancing Script, Satisfy) con vista previa en vivo
-- 📏 Tamaño real en milímetros con presets de esfera, letrero y nombre grande
-- 💲 Precio estimado por cantidad de piezas
-- 📲 Pedido por WhatsApp con el mensaje ya redactado
-- 📤 Botones para compartir la herramienta con otros talleres
-
-**Tech:** HTML5, CSS3, JavaScript (Vanilla, un solo archivo), Google Fonts, SVG
-
-🔗 **Demo en vivo:** https://nemelesurek.github.io/generador-nombres-laser/
-🔗 **Repo:** https://github.com/NemelesUrek/generador-nombres-laser
-
-Si te sirve en tu taller, apóyame con una ⭐ en el repo y sigue nuestra página de Facebook [3Dx77](https://www.facebook.com/3Dx77print), donde subimos productos personalizados en impresión 3D y corte láser.
-
----
-
-### 3. **NemelesInv** — Panel de inventario multicanal
-![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Fnemelesinv--demo-blue?logo=github)
-![Live](https://img.shields.io/badge/Live-GitHub%20Pages-brightgreen)
-
-**Landing page + Dashboard de inventario en vivo:**
-- 📊 Panel de control con KPIs, gráficos, tablas dinámicas
-- 💳 Módulo de facturación (comprobantes reales, descarga PDF)
-- 👥 Login con roles (admin/gerente/almacén/ventas)
-- 💱 Multi-moneda en vivo (MXN/USD/EUR/COP/GBP)
-- 🌗 Modo claro/oscuro
-- 📱 100% responsivo
-
-**Tech:** HTML5, CSS3, JavaScript (Vanilla, sin librerías externas), gráficos propios, LocalStorage
-
-🔗 **Demo en vivo:** https://nemelesurek.github.io/nemelesinv-demo/
-
----
-
-### 4. **Invitación de boda** — Landing interactivo
-![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Finvitacion--boda--demo-blue?logo=github)
-![Live](https://img.shields.io/badge/Live-GitHub%20Pages-brightgreen)
-
-**Sitio completo de invitación de boda (archivo único, sin dependencias externas):**
-- 🎨 4 paletas intercambiables en vivo (Salvia, Blush, Marino, Mocha)
-- ⏳ Contador regresivo al día de la boda
-- 📝 Formulario RSVP interactivo
-- 6️⃣ Secciones: Invitación, Historia, Código de etiqueta, Confirmación, Itinerario, Información
-- 🌗 Modo claro/oscuro persistente
-- 📱 Responsive, SVG/CSS puro
-
-**Tech:** HTML5, CSS3, JavaScript (Vanilla), Google Fonts
-
-🔗 **Demo en vivo:** https://nemelesurek.github.io/invitacion-boda-demo/
-
----
-
-### 5. **Sistema de Inventario API** — Backend Spring Boot
-![GitHub](https://img.shields.io/badge/Repo-NemelesUrek%2Finventario--api-blue?logo=github)
-![Live](https://img.shields.io/badge/Live-Render-informational)
-
-**Sistema de inventario completo desplegado en producción**:
-- 🔌 API REST completamente documentada (Swagger UI)
-- 📦 CRUD de productos (con **foto y código de barras**), proveedores, stock y movimientos con **comprobante PDF**
-- 🔐 Login de sesión con **roles (RBAC)** y anti fuerza bruta; **cada rol ve solo sus vistas** (almacén trabaja sin ver precios) — endurecido con pruebas de seguridad propias, en vivo en la demo
-- 📷 **Escáner de códigos** con lector USB o con la **cámara del teléfono** (HTTPS local + QR, offline)
-- 🖥️ **App de escritorio para Windows**: instalador propio (Inno Setup), ventana nativa, bandeja del sistema y splash — mismo backend, JRE embebido
-- 🗄️ Base de datos SQL con JPA/Hibernate (H2 en la demo; portable a PostgreSQL/MySQL)
-- ✅ Tests de integración (MockMvc) en **CI/CD con GitHub Actions** + despliegue en Render
-- 🧾 Facturación electrónica CFDI 4.0 (México) — rama `feature/efactura`, en desarrollo
-
-**Tech:** Java 17, Spring Boot 3.x (Web, Security, JPA), SQL, Maven, Docker, GitHub Actions, jpackage + Inno Setup
-
-🔗 **Repo:** https://github.com/NemelesUrek/inventario-api
-🔗 **API en vivo:** https://inventario-api-h6b3.onrender.com/swagger-ui/index.html *(plan gratuito: el primer arranque tarda ~30-50 s)*
-
----
-
-## 🛠️ Stack tecnológico
-
-| Frontend | Backend | Base de datos | DevOps | Herramientas |
-|----------|---------|---------------|--------|--------------|
-| HTML5, CSS3, JS | Java 17/21, Spring Boot | H2, PostgreSQL | Docker, GitHub Actions | Git, Maven |
-| Bootstrap 5 | PaperMC, Geyser/Floodgate | SQLite (WAL) | Render, Linux | VS Code, IntelliJ IDEA |
-| Responsive Design | REST APIs, RBAC, Raytracing 3D | Migrations | CI/CD, JUnit 5 | Postman, Swagger |
-
-**Taller:** impresión 3D (PLA, ABS, resina), corte y grabado láser (MDF, madera, acrílico), diseño de archivos SVG para corte.
-
----
-
-## 💼 Sobre mí
-
-- 🎓 Experiencia: Backend Java/Spring Boot, arquitectura modular, APIs REST, bases de datos SQL y sistemas crossplay
-- 🌐 Multilingüe: JavaScript, HTML/CSS, SQL, Python, Bash
-- 🚀 Mentalidad: Código limpio, testing, documentación, seguridad first
-- 📍 Ubicación: Jilotepec, México
-- ✉️ Contacto: [LinkedIn](https://www.linkedin.com/in/emuiser-ponce-mayorga-252991137/)
-- 📘 Facebook: [3Dx77](https://www.facebook.com/3Dx77print) — productos personalizados en 3D y láser
-
----
-
-## 📈 Últimas actualizaciones
-
-- **Dic 2026 (finales):** **Bahía Negra RP** alcanza **39 módulos / 66 plugins / ~79k LOC Java**, cámara 3D raytracer sin mods, 42 props 3D animados y showcase visual actualizado (código de producción 100% privado)
-- **Dic 2026:** Generador de nombres para corte láser publicado, herramienta gratuita para talleres con demo en vivo
-- **Jul 2026:** App de escritorio de Windows con instalador propio (Inno Setup + bandeja + splash) y **vistas por rol** en la interfaz — todo en vivo en la demo
-- **Jul 2026:** Login con roles y endurecimiento de seguridad fusionados a `main` (la demo ahora pide sesión)
-- **Jun 2026:** Landing de invitación de boda en vivo + panel de inventario multicanal
-- **Jun 2026:** API de inventario en producción con seguridad verificada
-
----
-
-**¿Necesitas una solución personalizada o un servidor/integración de Minecraft?**
-Disponible para:
-- ✅ **Plugins a medida (PaperMC/Java)**, economías anti-dupes e integraciones (Discord, voz, APIs)
-- ✅ **Crossplay real Java + Bedrock + Switch** (UI unificada, packs optimizados, modelos 3D animados)
-- ✅ **Auditorías técnicas y de seguridad** (dupes, permisos, rendimiento e integridad de BD)
-- ✅ Desarrollo de APIs REST en Spring Boot y arquitectura backend Java
-- ✅ Dashboards web interactivos y sistemas de inventario / gestión
-- ✅ Landing pages responsivas y herramientas web para talleres 3D/láser
-
-🔗 **Catálogo de servicios (EN/ES):** https://github.com/NemelesUrek/nemeles-rp-showcase/blob/main/docs/SERVICES.md  
-💌 **Contacto:** emuiser1@gmail.com
-
----
-
-**Licencia:** MIT *(repos web/herramientas)* · **Showcase Bahía Negra RP:** Todos los derechos reservados | **Últimas actualizaciones:** diciembre 2026
+<p align="center">
+  <sub>Workshop side-craft: 3D printing &amp; laser engraving at <a href="https://www.facebook.com/3Dx77print">3Dx77</a> · If any open-source tool helped you, a ⭐ star goes a long way!</sub>
+</p>
