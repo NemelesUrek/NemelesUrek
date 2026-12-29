@@ -144,15 +144,16 @@ Si te sirve en tu taller, apóyame con una ⭐ en el repo y sigue nuestra págin
 
 ---
 
-**¿Necesitas una solución personalizada?**
+**¿Necesitas una solución personalizada o un servidor/integración de Minecraft?**
 Disponible para:
+- ✅ **Plugins a medida (PaperMC/Java)**, economías anti-dupes e integraciones (Discord, voz, APIs)
+- ✅ **Crossplay real Java + Bedrock + Switch** (UI unificada, packs optimizados, modelos 3D animados)
+- ✅ **Auditorías técnicas y de seguridad** (dupes, permisos, rendimiento e integridad de BD)
 - ✅ Desarrollo de APIs REST en Spring Boot y arquitectura backend Java
-- ✅ Dashboards web interactivos
-- ✅ Sistemas de inventario / gestión
-- ✅ Landing pages responsivas
-- ✅ Auditoría de seguridad en aplicaciones
-- ✅ Herramientas web para talleres de impresión 3D y corte láser
+- ✅ Dashboards web interactivos y sistemas de inventario / gestión
+- ✅ Landing pages responsivas y herramientas web para talleres 3D/láser
 
+🔗 **Catálogo de servicios (EN/ES):** https://github.com/NemelesUrek/nemeles-rp-showcase/blob/main/docs/SERVICES.md  
 💌 **Contacto:** emuiser1@gmail.com
 
 ---
