@@ -25,7 +25,7 @@ Desarrollador independiente enfocado en **arquitectura escalable y entrega rápi
 - 📸 **Cámara Real 3D sin mods:** motor raytracer de vóxeles propio en Java que renderiza día/atardecer/noche, interiores, agua translúcida y selfies 3D directo a mapas vanilla (`FILLED_MAP`)
 - 📱 **Smartphone crossplay propietario:** mensajería, noticias, despacho de servicios, GPS con faro vertical (0 entidades) y UI adaptada a ratón, táctil y mando
 - 🧊 **42 props 3D animados** sincronizados Java + Bedrock dentro del presupuesto estricto de Nintendo Switch (**7.75 MiB ZIP / 19.25 MiB RAW**)
-- 🔒 **Economía dual atómica, justicia, vehículos, carreras y ciudad viva con FSM** *(código de producción privado; solo arquitectura, métricas y renders con marca de agua)*
+- 🔒 **Economía dual atómica, justicia, vehículos, carreras y ciudad viva con FSM** *(repo 100% sin código fuente: solo arquitectura, 6 ADRs, roadmap de QA y renders con marca de agua)*
 
 **Tech:** Java 21 / 17, PaperMC 1.21.11, Maven, SQLite/HikariCP, Geyser/Floodgate, Raytracing 3D, JUnit 5, GitHub Actions
 
